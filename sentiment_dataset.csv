@@ -1,0 +1,93 @@
+sentence,label
+"This product is excellent.",positive
+"I love this new phone.",positive
+"The customer service was amazing.",positive
+"The movie was fantastic and fun.",positive
+"I am very happy with the results.",positive
+"The food tasted great.",positive
+"The app is easy to use.",positive
+"Delivery was fast and reliable.",positive
+"The book is inspiring.",positive
+"My day started wonderfully.",positive
+"The design looks beautiful.",positive
+"I enjoyed every moment of the trip.",positive
+"The class was engaging and clear.",positive
+"Their support team solved my issue quickly.",positive
+"The room was clean and comfortable.",positive
+"This laptop performs very well.",positive
+"I had a pleasant experience.",positive
+"The music sounds awesome.",positive
+"Everything works perfectly.",positive
+"The meeting was productive.",positive
+"Your presentation was impressive.",positive
+"The package arrived in perfect condition.",positive
+"I feel confident about the exam.",positive
+"I have a gift for you",positive
+"The camera takes sharp photos.",positive
+"This software saves me time.",positive
+"The festival was delightful.",positive
+"I appreciate your kindness.",positive
+"The team did an outstanding job.",positive
+"This coffee tastes wonderful.",positive
+"I have joyful emotions.",positive
+"This product is terrible.",negative
+"I hate the new update.",negative
+"The customer service was rude.",negative
+"The movie was boring and too long.",negative
+"I am disappointed with the results.",negative
+"The food tasted awful.",negative
+"The app crashes all the time.",negative
+"Delivery was very late.",negative
+"The book is confusing.",negative
+"My day started badly.",negative
+"The design looks ugly.",negative
+"I regret buying this item.",negative
+"The class was dull and unclear.",negative
+"Their support team ignored my issue.",negative
+"The room was dirty and noisy.",negative
+"This laptop is very slow.",negative
+"I had a terrible experience.",negative
+"The music sounds horrible.",negative
+"Nothing works properly.",negative
+"The meeting was a waste of time.",negative
+"Your presentation was disappointing.",negative
+"The package arrived damaged.",negative
+"I feel stressed about the exam.",negative
+"The update made everything worse.",negative
+"The camera takes blurry photos.",negative
+"I got fired today.",negative
+"This software causes problems.",negative
+"The festival was chaotic.",negative
+"I do not trust this brand.",negative
+"The team did a poor job.",negative
+"This coffee tastes bitter and burnt.",negative
+"The weather is sunny today.",neutral
+"I went to the market in the morning.",neutral
+"The meeting starts at 10 AM.",neutral
+"She is reading a book.",neutral
+"The train arrives in fifteen minutes.",neutral
+"This phone has a 6-inch screen.",neutral
+"He is sitting near the window.",neutral
+"The package is on the table.",neutral
+"They live in a small town.",neutral
+"The class is in room 204.",neutral
+"I drank water after lunch.",neutral
+"The website has a search bar.",neutral
+"We traveled by bus yesterday.",neutral
+"The report contains three sections.",neutral
+"Today is Monday.",neutral
+"The computer is on the desk.",neutral
+"I wrote an email this morning.",neutral
+"The store closes at 9 PM.",neutral
+"There are five chairs in the office.",neutral
+"The file is saved in the folder.",neutral
+"He wears glasses.",neutral
+"The car is parked outside.",neutral
+"I have a meeting tomorrow.",neutral
+"This bottle is made of glass.",neutral
+"The lesson lasted one hour.",neutral
+"She works at a hospital.",neutral
+"The cat is sleeping.",neutral
+"Our flight leaves tonight.",neutral
+"I bought bread and milk.",neutral
+"The document is printed.",neutral
